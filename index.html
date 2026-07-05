@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamagotchi Gen 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="device">
+  <div class="device-top">
+    <span class="led" id="led"></span>
+    <span class="brand">TAMA-GOTCHI</span>
+  </div>
+
+  <div class="screen-wrap">
+    <div class="screen" id="screen">
+      <div class="screen-header">
+        <div class="stat-pips" id="hungerPips" title="Hunger"><span class="stat-label">H</span></div>
+        <div class="stat-pips" id="happyPips" title="Happiness"><span class="stat-label">S</span></div>
+        <div class="clock" id="clock">00:00</div>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="poop-row" id="poopRow"></div>
+        <div class="sprite" id="sprite">🥚</div>
+        <div class="ground"></div>
+      </div>
+
+      <div class="message" id="message">A new egg has arrived...</div>
+
+      <div class="icon-menu" id="iconMenu">
+        <div class="icon" data-action="feed" title="Feed">🍎</div>
+        <div class="icon" data-action="lamp" title="Lamp">💡</div>
+        <div class="icon" data-action="play" title="Play">🎮</div>
+        <div class="icon" data-action="medicine" title="Medicine">💊</div>
+        <div class="icon" data-action="clean" title="Clean">🧹</div>
+        <div class="icon" data-action="discipline" title="Discipline">✋</div>
+        <div class="icon" data-action="status" title="Status">❤️</div>
+      </div>
+    </div>
+
+    <div class="submenu hidden" id="submenu"></div>
+  </div>
+
+  <div class="buttons">
+    <button class="btn" id="btnA" title="Previous">A</button>
+    <button class="btn" id="btnB" title="Select">B</button>
+    <button class="btn" id="btnC" title="Next">C</button>
+  </div>
+
+  <div class="reset-area">
+    <button class="reset-pin" id="resetBtn" title="Reset">⟲ reset</button>
+  </div>
+</div>
+
+<div class="footnote">
+  Runs on real elapsed time — close the tab, come back later, and your pet will have kept living (or not) while you were away.
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
